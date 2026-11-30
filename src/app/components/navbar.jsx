@@ -45,9 +45,7 @@ const pathname = usePathname();
                 {link.name}
               </Link>
 
-              {/* {index !== navLinks.length - 1 && (
-                <span className="text-xs text-white/70">·</span>
-              )} */}
+             
             </div>
           ))}
         </div>
